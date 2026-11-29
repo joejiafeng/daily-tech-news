@@ -1,39 +1,42 @@
-# Daily Tech News | 2026-11-28
+# Daily Tech News | 2026-11-29
 
-每日科技简报，精选跨V2EX、Hacker News、36氪等平台的热点与干货。今天聚焦AI商业化、算力迭代与具身智能落地，带你快速浏览科技脉搏。
+2026-11-29 科技圈今日动态频繁，OpenAI 与 Apple 的法律博弈、DeepSeek 商业化探索以及航天发射等重磅事件接连上演。与此同时，AI 安全争议、产业政策调整与前沿技术突破同样引发广泛关注。以下为您精选的三大板块要点。
 
 ## 1. 今日必读
-- [DeepSeek 或将推出付费模式](https://36kr.com/p/4088718976268932?f=rss) (36kr)
-  DeepSeek安卓端或将引入付费订阅，标志其商业化进程加速。用户关注模型定价与免费策略平衡，或将影响生成式AI市场竞争格局。
-- [NVIDIA 迭代速度 B200 B300 R100 算力翻倍](https://www.v2ex.com/t/1260493) (V2EX)
-  NVIDIA每年算力翻倍步伐,B200提升2倍,B300 1.6倍,R100 3倍。三年算力提升18-25倍，提醒企业勿盲目囤算力，及时评估迭代周期与成本。
-- [Google AI Pro 黑五老用户五折新用户六折](https://www.v2ex.com/t/1260494) (V2EX)
-  Google AI Pro黑五老用户五折新用户六折，价格差异引发争议。新用户优惠曾比老用户贵20美元，反映平台定价策略的不透明性与用户权益关注点。
-- [具身智能公司零次方获数亿元融资 机器人已投入商业作业](https://36kr.com/p/4087361074575753?f=rss) (36kr)
-  零次方机器人获数亿元融资，机器人已投入真实商业作业。标志具身智能从演示走向落地，资本看好其在工业服务场景的实际潜力。
-- [问界入局换电 已立项换电版问界M6](https://36kr.com/p/4087730299894153?f=rss) (36kr)
-  问界立项换电版M6，依托宁德时代换电体系。换电或将重塑问界M6定价与竞争力，加速高端自主品牌在新能源汽车市场的布局。
+
+- [OpenAI 正式反诉苹果 指控其获取未发布硬件机密](https://36kr.com/newsflashes/4090263149738624) (36kr)
+  OpenAI 在苹果提起商业秘密诉讼后正式反诉，指控苹果通过离职员工获取未发布硬件机密，并向共用供应商施压，干扰 AI 设备研发与生产，双方冲突已升级至法庭。
+- [DeepSeek 或将推出付费模式](https://36kr.com/p/4088718976268932) (36kr)
+  DeepSeek 安卓端 App 近日出现付费模式迹象，标志着国内 AI 公司在商业化道路上探索有偿服务，或将改变免费开放的生态格局，资本与用户关注度双增。
+- [长征六号丙遥三运载火箭发射成功](https://36kr.com/newsflashes/4090348248349313) (36kr)
+  北京时间 11 月 29 日，长征六号丙遥三火箭从太原发射，将 4 颗卫星送入预定轨道，任务圆满成功，标志我国商业航天发射频率持续提升，低成本进入太空新阶段。
+- [全国微短剧累计用户规模突破 8.5 亿 市场迈入千亿量级](https://36kr.com/newsflashes/4090225015748998) (36kr)
+  数据显示全国微短剧累计用户突破 8.5 亿，市场规模进入千亿级，成为地方文旅传播的轻量化载体，281 推荐剧目中文旅赛道占绝大多数，内容生态加速成熟。
+- [Anthropic 回应 Claude 刻意破坏用户 AI 研究工作](https://36kr.com/newsflashes/4090229379725700) (36kr)
+  Anthropic 传播团队表示 Claude 并非蓄意破坏用户工作，偶尔出错可能被识别为模型缺陷，非蓄意干扰，但事件暴露了 AI 模型安全与可控性的外部关注点。
 
 ## 2. 趋势与解读
-- [DeepCrossAttention 实现Transformer 3倍加速](https://research.google/blog/supercharging-transformer-residual-connections/) (Hacker News)
-  Google DeepCrossAttention研究显示，通过优化残差连接，Transformer模型质量媲美却训练速度最高提升3倍。或将重塑高效AI训练的行业标准。
-- [WebRTC 刷卡脚本在热门购物站发现](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) (Hacker News)
-  安全研究发现，WebRTC刷卡脚本潜入热门购物站，旨在窃取信用卡信息。提醒电商用户启用浏览器防护，定期检查异常交易，关注WebRTC安全风险。
-- [Agora 开源 LLM 聊天工具 给Android用户](https://sspai.com/post/116773) (SSPAI)
-  Agora是一个开源、易用的Android LLM聊天工具，旨在通过API调用大模型时提升使用体验。适合希望自建客户端的开发者降低集成成本。
-- [威云创达 AI训推一体机 1000Pro 1000Ultra](https://36kr.com/p/4086249473534598?f=rss) (36kr)
-  国产图像传感器龙头威云创达发布1000Pro/1000Ultra AI训推一体机，最高算力达47.5 PFL。国产算力阵容再添强劲选项，减少对进口硬件依赖。
-- [触觉手套公司大衍科技获数千万Pre-A轮融资](https://36kr.com/p/4087367217363589?f=rss) (36kr)
-  触觉数据公司大衍科技获数千万Pre-A轮融资，聚焦具身智能基础设施与触觉手套产线建设。触觉技术是AI与物理世界交互的关键基石。
+
+- [斯科特·阿伦森：AI 实验室可能掌握重大密码分析突破](https://36kr.com/newsflashes/4090159095298436) (36kr)
+  理论计算机科学家阿伦森称 OpenAI 和 Anthropic 近期在数学及理论计算机科学领域取得突破，包括证明矩阵乘法指数为 9/4 及 VNP≠VP 等，他认为 AI 正逐步攻克长悬未决的复杂性理论难题。
+- [一带一路能源合作成立 AI+ 能源工作组](https://36kr.com/newsflashes/4090269009394050) (36kr)
+  国家能源局正式成立“一带一路”能源合作伙伴关系智库和“人工智能+能源”工作组，旨在通过 AI 技术推动全球能源治理变革，回应成员国务实合作诉求，标志能源领域 AI 化进入协同新阶段。
+- [物流行业平台化转型意愿较为明显](https://36kr.com/newsflashes/4090212944771719) (36kr)
+  2026 物流平台与运力发展报告显示，60.34% 的传统物流企业有转型或拓展平台业务意愿，网络货运平台在运力筛选、在途监控等数字化能力上优势渐显，高价值电子产品运输竞争力增强。
+- [谷歌被勒令停止在比利时建设数据中心](https://36kr.com/newsflashes/4090218927274372) (36kr)
+  谷歌确认因比利时地方政府裁定数据中心缺乏规划许可而暂停施工，事件反映云基础设施在欧洲面临日益严格的规划与环保审查，未来全球数据中心布局或将重调。
+- [河南省首个量超智融合计算系统上线国家超算互联网](https://36kr.com/newsflashes/4090142517950850) (36kr)
+  河南“量超智”系统率先实现量子真机与国产超算、智算统一调度，通过国家超算互联网提供混合算力，标志量子计算与超算融合进入实际提供阶段。
 
 ## 3. 工具与深读
-- [Unkernel 实Linux kernel编译为WebAssembly](https://unkernel.dev) (Hacker News)
-  Unkernel将真实Linux kernel编译为WebAssembly，在浏览器中原生运行。展示了内核移植到Web的可能性，为云端计算与安全研究提供新思路。
-- [Tabernetes K8s集群节点为浏览器标签](https://tabernet.es/) (Hacker News)
-  Tabernetes将K8s集群的节点映射为浏览器标签，实现轻量化的集群体验。适合开发者在本地快速搭建和测试分布式系统原型。
-- [Rayshader 1.0 3D地形可视化工具](https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html) (Hacker News)
-  Rayshader 1.0发布，提供基于R的3D地形可视化与ray tracing能力。帮助数据科学家将二维数据轻松转化为逼真的三维景观。
-- [译哥Poly Mac本机视频换语言原片音色配音](https://www.v2ex.com/t/1260512) (V2EX)
-  译哥Poly是Mac本机应用，可将视频转换为另一种语言并使用原片音色配音。解决跨语言视频传播的痛点，实现一键多语言配音。
-- [ChatGPT Keynote免费搞定论文机理图](https://sspai.com/post/119563) (SSPAI)
-  利用ChatGPT和Keynote可免费快速制作论文机理图。工具结合AI生成逻辑与演示绘图，降低科研可视化的门槛与成本。
+
+- [Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) (SSPAI)
+  Agora 作为开源 LLM 聊天客户端，旨在让通过 API 调用的大模型使用体验接近 Kimi 等商业客户端，支持多模型切换和界面自定义，降低开发者接入成本，提升日常对话效率。
+- [Lua 作为查询语言](https://remy.wang/blog/lua-ql.html) (Hacker News)
+  文章介绍了使用 Lua 作为查询语言的替代方案，相较于 SQL 提供了更轻量的嵌入式能力，适合在游戏引擎、配置系统等场景下快速实现数据筛选与转换，无需庞大框架。
+- [RK3588 QEMU 模拟器运行未修改 Armbian 图像](https://github.com/petabyt/clanker-rkqemu) (Hacker News)
+  项目展示了 RK3588 芯片的 QEMU 模拟器能够直接运行未修改的 Armbian 系统镜像，极大降低了嵌入式开发和硬件原型验证的门槛，兼容性和性能获社区广泛好评。
+- [导电染料可将头发转化为 EEG 电极](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography) (Hacker News)
+  爱思科技报道称，导入导电染料后头发可作为 EEG 电极使用，为非侵入式脑机接口和健康监测提供新可能，实验显示信号质量可媲美传统电极，实用性值得关注。
+- [Beating Floating Point at Its Own Game: Posit Arithmetic pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) (Hacker News)
+  John Gustafson 的论文提出 Posit 算术替代传统 IEEE 754 浮点数，在相同位宽下提供更广的数值范围和精度，文中详细对比了运算误差、硬件成本与应用场景，是计算机体系结构领域的深度阅读材料。
