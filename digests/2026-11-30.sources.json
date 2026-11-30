@@ -1,0 +1,820 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T15:56:20.019624+08:00",
+  "v2ex": [
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+      "url": "https://www.v2ex.com/t/1260856",
+      "summary": "在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。 做它...",
+      "published": "2026-11-30T10:44:58+08:00",
+      "score": 95
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "开智以后绝对不会买的衣服是什么",
+      "url": "https://www.v2ex.com/t/1260826",
+      "summary": "",
+      "published": "2026-11-30T09:56:28+08:00",
+      "score": 89
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "gemini 怎么读？",
+      "url": "https://www.v2ex.com/t/1260881",
+      "summary": "",
+      "published": "2026-11-30T11:33:13+08:00",
+      "score": 88
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+      "url": "https://www.v2ex.com/t/1260817",
+      "summary": "观点：黎曼猜想的解决，表明在大模型算力比拼中，西大获得了压倒性胜利。 补充：我认为这是第一阶段结束的标志性事件，也算是大模型厂商对前期海量资源投入后，得到的非常完美的结果。 我的疑惑：第二阶段的战场在哪里？第二阶段的完美成果是什么？高潮后就会陷入空虚，是否对于着资本市场挤泡沫？",
+      "published": "2026-11-30T09:40:56+08:00",
+      "score": 87
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "关于“婚姻和性义务”",
+      "url": "https://www.v2ex.com/t/1260825",
+      "summary": "今早看到个报道：法国议会两院就“婚姻不构成性义务”法案达成一致 想看看 v 友怎么看待婚姻和性义务之间的关系 理性讨论！！！理性讨论！！！理性讨论！！！",
+      "published": "2026-11-30T09:53:37+08:00",
+      "score": 83
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+      "url": "https://www.v2ex.com/t/1260812",
+      "summary": "以前古法编程的时候，时间过得很快。现在时间尤其难熬，更重要的是，效率越来越高，反而越感受不到输出的价值。每天翻很多遍论坛、摸鱼、做自己的事，也是索然无味。 看着其他较传统部门同事忙忙碌碌的样子，虽然我也很忙，但是我们的忙碌是不一样的。我的软件职业生涯不会就在这种索然无味中走完吧？ 各位 V 友有同样的感觉吗？",
+      "published": "2026-11-30T09:24:17+08:00",
+      "score": 82
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+      "url": "https://www.v2ex.com/t/1260821",
+      "summary": "站点： https://hyperapi.cc 欢迎加 QQ 群：1095326876",
+      "published": "2026-11-30T09:50:35+08:00",
+      "score": 76
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+      "url": "https://www.v2ex.com/t/1260803",
+      "summary": "- 失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。 - 看你们能玩到哪些隐藏剧情哈哈 - 能切换方言的，看有没有你们那边的语言 - 下方有二维码哈 --- 如果觉得能玩，希望多多分享吧，谢谢 --- ![img](https://i.imgur.com/p7ypQsQ.jpeg)",
+      "published": "2026-11-30T08:27:56+08:00",
+      "score": 74
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "想知道现在大学软件工程专业还教编程吗",
+      "url": "https://www.v2ex.com/t/1260719",
+      "summary": "上学那会（15 年左右），学的 java 课程还是落后于工作中真实运用技术好几年的内容，不知道现在都用 ai 写了，大学课程有没有发生什么变化",
+      "published": "2026-11-29T16:42:38+08:00",
+      "score": 69
+    },
+    {
+      "source": "V2EX",
+      "source_type": "v2ex",
+      "title": "最后还是买了 a7c2 28 60 套机，另外买了 24-50 G 镜头，还想再买个索尼 20-70 G，合理吗？",
+      "url": "https://www.v2ex.com/t/1260871",
+      "summary": "各位大佬，趁着优惠，8000 元入手了 A7C2 国行 28-60 套机，感觉价格还不错。28-60 套头准备出了，虽然足够轻便，但光圈和焦段覆盖还是差了点意思。 目前已经入手 40mm F2.5 G，还想再添一支拍风景 主要考虑以下几个方面： * 40 G： 日常挂机、拍娃。不太习惯 50mm 的视角，出街感觉比较局促，加上小孩喜欢到处跑，50mm...",
+      "published": "2026-11-30T11:12:39+08:00",
+      "score": 52
+    }
+  ],
+  "hackernews": [
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "summary": "",
+      "published": "2026-11-30T11:49:48+08:00",
+      "score": 147
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "summary": "",
+      "published": "2026-11-28T17:42:09+08:00",
+      "score": 49
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
+      "published": "2026-11-30T07:39:37+08:00",
+      "score": 318
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "summary": "",
+      "published": "2026-11-30T07:31:48+08:00",
+      "score": 228
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "",
+      "published": "2026-11-30T01:02:54+08:00",
+      "score": 385
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "summary": "",
+      "published": "2026-11-30T07:36:19+08:00",
+      "score": 151
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "summary": "",
+      "published": "2026-11-30T07:42:42+08:00",
+      "score": 160
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "summary": "",
+      "published": "2026-11-30T09:40:11+08:00",
+      "score": 66
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "summary": "",
+      "published": "2026-11-28T09:08:30+08:00",
+      "score": 16
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "summary": "",
+      "published": "2026-11-30T07:36:54+08:00",
+      "score": 85
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "summary": "",
+      "published": "2026-11-25T05:49:50+08:00",
+      "score": 121
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": "",
+      "published": "2026-11-30T01:26:09+08:00",
+      "score": 235
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "summary": "",
+      "published": "2026-11-30T01:12:02+08:00",
+      "score": 225
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "summary": "",
+      "published": "2026-11-28T08:25:06+08:00",
+      "score": 37
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "summary": "",
+      "published": "2026-11-30T07:02:27+08:00",
+      "score": 486
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "summary": "",
+      "published": "2026-11-28T04:29:30+08:00",
+      "score": 107
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "summary": "",
+      "published": "2026-11-30T12:17:15+08:00",
+      "score": 22
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "summary": "",
+      "published": "2026-11-28T01:07:31+08:00",
+      "score": 58
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "summary": "",
+      "published": "2026-11-30T03:54:02+08:00",
+      "score": 399
+    },
+    {
+      "source": "Hacker News",
+      "source_type": "hackernews",
+      "title": "Why MySQL OR is slower than IN",
+      "url": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+      "summary": "",
+      "published": "2026-11-28T20:21:31+08:00",
+      "score": 14
+    }
+  ],
+  "rss": [
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "《杀戮尖塔》制作人：与中国玩家的沟通，我们做得还不好",
+      "url": "https://36kr.com/p/4091936706787977?f=rss",
+      "summary": "文丨二几 《杀戮尖塔》是独立游戏领域的现象级作品，也是很多玩家接触独立游戏的起点。 但自从《杀戮尖塔2》发布抢先体验（EA）版本以来，游戏的口碑经历了几番起伏。差评主要集中在游戏平衡性上，例如3月Beta版本的卡牌削弱，以及此后频繁的小幅数值调整。当然，讨论也不止于游戏本身，例如关于不同区域玩家的反馈方式，以及制作组的巴塞罗那假期。 制作组在更新日志里...",
+      "published": "2026-11-30T15:40:28+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "一座AI之城的真实进度条",
+      "url": "https://36kr.com/p/4091917985036676?f=rss",
+      "summary": "距离2026世界机器人大会（WRC）和人形机器人运动会落幕，已经过去一段时间。赛事的热度退去，反而更适合冷静观察：那些赛道上的奔跑、展台上的演示，究竟给北京亦庄留下了什么？ 如果把视角拉高一点，会发现一个更有意思的现象：2026年被业界公认为人形机器人规模化落地的关键元年。 这一年，工信部在北京亦庄发布了我国首个覆盖全产业链的国家级标准体系——《人形机...",
+      "published": "2026-11-30T15:14:41+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "未来不远机器人创始人张翼：从做出来到卖出去 家庭具身智能的商业化拐点 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4091888459037321?f=rss",
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟...",
+      "published": "2026-11-30T14:50:18+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "lululemon押注高校跑步社区，寻找瑜伽之外的增长空间｜最前线",
+      "url": "https://36kr.com/p/4091665126078848?f=rss",
+      "summary": "11月29日，lululemon连续第二年携手高百接力赛，在上海举办2026年全国总决赛。来自海内外85支高校队伍、超过1000名大学生跑者参与比赛。赛事采用10人160公里团队接力赛制，覆盖全国七大区域。 相比一场常规的体育赛事赞助，lululemon今年的投入更接近一次长期社区运营：品牌与上海交通大学、兰州交通大学、武汉大学、北京邮电大学、华中农业...",
+      "published": "2026-11-30T14:11:37+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+      "url": "https://36kr.com/p/4091817594960259?f=rss",
+      "summary": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。 两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以...",
+      "published": "2026-11-30T13:33:12+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "见证上升的力量｜WISE2026「空天产业创新企业」名册发布",
+      "url": "https://36kr.com/p/4087446248831617?f=rss",
+      "summary": "一个产业的阶段性变化，直观地体现在它的语言体系里。 过去十年，中国空天产业的头条被试验和样机占据，而刚刚过去的这一年，关键词好像变了：订单、产能、交付、营收。技术壁垒固然重要，但它必须开始接受商业化能力的检验；资本仍在入场，只是耐心开始变得有选择。 在这样的节点上，什么样的空天企业走在了前面？三个月前，我们发起 「WISE2026商业之王 年度空天产业...",
+      "published": "2026-11-30T10:37:49+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+      "url": "https://36kr.com/p/4091597237975682?f=rss",
+      "summary": "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。 高维量芯成立于2026年8月，定位...",
+      "published": "2026-11-30T09:48:10+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+      "url": "https://36kr.com/p/4091496292416134?f=rss",
+      "summary": "今日热点导览 月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相 马斯克：SpaceX未来市值将达128000000000000000000美元 董明珠曾坦言骂员工并无恶意，是因为觉得他笨 愤怒的小鸟重新上架AppStore，并开启全平台预约 品胜召回近1.2万个充电宝，涉及6款产品 摩尔线程：拟5亿元至10亿元回购公司股份 T...",
+      "published": "2026-11-30T08:07:32+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+      "url": "https://36kr.com/p/4090559552748169?f=rss",
+      "summary": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。 自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产...",
+      "published": "2026-11-29T16:13:37+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "52款产品入选，WISE2026年度「焦点」产品重磅发布",
+      "url": "https://36kr.com/p/4089391855991424?f=rss",
+      "summary": "【广汽领程T9体验测评】 &amp;amp;nbsp; 【BMC瑞迈特E6系列睡眠呼吸机体验测评】 &amp;amp;nbsp; 本文来自微信公众号 “36氪” ，36氪经授权发布。",
+      "published": "2026-11-28T22:01:15+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "新石器获漱玉平民投资入股，双方达成战略合作",
+      "url": "https://36kr.com/newsflashes/4091928828066179?f=rss",
+      "summary": "36氪获悉，“新石器”与漱玉平民”宣布达成战略合作，漱玉平民以战略投资方式入股新石器。双方将围绕医药物流“仓到店”补货、门店即时配送及夜间应急调配等场景，推进L4级无人配送车在漱玉平民智慧仓网中的应用，共同构建“智能仓储＋无人运力”一体化的医药供应链新链路。",
+      "published": "2026-11-30T15:48:05+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "日本央行行长称每次会议均将研判是否加息",
+      "url": "https://36kr.com/newsflashes/4091924573239681?f=rss",
+      "summary": "日本央行行长植田和男表示，日本央行将在每次货币政策会议上，根据经济、物价和金融形势研判是否调整政策，包括即将到来的12月会议。植田当天在名古屋市举行的金融经济座谈会上说，基础通胀率达到2%后，如何将其稳定在这一水平，成为日本央行更加重视的问题。他说，“真正的关键时期从现在才开始。”（新华财经）",
+      "published": "2026-11-30T15:40:48+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "“2026中国企业500强”发布，千亿级企业扩容",
+      "url": "https://36kr.com/newsflashes/4091940869782148?f=rss",
+      "summary": "中国企业联合会、中国企业家协会发布“2026中国企业500强”。其中，营业收入超千亿元企业275家，较上年增长8家。2026中国企业500强实现营业收入110.48万亿元，较上年增长0.30%；资产总额505.63万亿元，增长9.72%。值得关注的是，入围企业研发总费用达1.95万亿元，相当于2025年全社会研发投入的49.62%，研发投入总额占营业收...",
+      "published": "2026-11-30T15:37:30+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "三花资产宣布调整旗下基金首次申购及追加申购金额起点",
+      "url": "https://36kr.com/newsflashes/4091940282317448?f=rss",
+      "summary": "36氪获悉，三花资产发布公告，决定自2026年12月1且起，调整旗下三花茁衡系列基金的申购金额起点：首次申购金额起点调整为500万元；已持有三花资产旗下基金份额的投资者，追加申购同一基金或三花茁衡系列其他基金，追加申购起点金额为50万元。",
+      "published": "2026-11-30T15:36:54+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "日本交易所正研究延长股票交易时间的可能性",
+      "url": "https://36kr.com/newsflashes/4091922775882375?f=rss",
+      "summary": "据报道，日本交易所集团（JPX）正在研究延长股票交易时间的可能性。该集团首席执行官表示，随着美国股市下周开始实行每天23小时交易，日本交易所集团也在为此做准备。日本交易所集团首席执行官山道裕己表示，首先必须研究延长交易时间可能给市场参与者带来哪些问题，他正在考虑与市场参与者举行会议，以便建立一种市场参与者能够适应的交易机制。（财联社）",
+      "published": "2026-11-30T15:35:57+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "机构：2026年全球AR眼镜出货量将达131万台，有望于2030年成长至3211万台",
+      "url": "https://36kr.com/newsflashes/4091920415832456?f=rss",
+      "summary": "36氪获悉，据集邦咨询发布的《2026近眼显示市场趋势与技术分析》，2026年全球AR眼镜出货量正式跨越百万台门槛，出货量将达131万台，年增118.2%，并有望于2030年成长至3211万台。随着品牌加速产品布局，市场呈现产品定位分化、整机设计优化与AI生态整合三大趋势，带动光引擎与光波导供应链朝向技术创新、成本改善及量产规模扩张。",
+      "published": "2026-11-30T15:27:36+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "金正恩在10月访问丹东后再次访华，外交部介绍有关安排",
+      "url": "https://36kr.com/newsflashes/4091927400233351?f=rss",
+      "summary": "郭嘉昆表示，此次国事访问期间，习近平总书记将为金正恩总书记举行欢迎仪式、会谈和欢迎宴会，就中朝关系及共同关心的问题交换意见。具体情况中方将及时发布消息。郭嘉昆介绍，中朝是山水相连的社会主义友好邻邦，近年来，在习近平总书记和金正恩总书记的战略引领下，中朝关系迈入新的历史时期，各领域交流合作保持良好势头，为推动各自社会主义事业发展、维护地区乃至世界和平稳定...",
+      "published": "2026-11-30T15:23:48+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "腾讯发布AI原生语音助手Chatterfly",
+      "url": "https://36kr.com/newsflashes/4091918666545800?f=rss",
+      "summary": "36氪获悉，腾讯正式发布AI原生语音助手Chatterfly，Chatterfly能通过智能语义识别理解用户的语音需求，输出贴合场景的内容；它还能理解用户的意图，直接帮用户查信息、写文稿、改内容，实现从输入到执行。目前，Chatterfly已覆盖 macOS、Windows、iOS、Android四端。",
+      "published": "2026-11-30T15:21:47+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "国内首款口服减重GLP-1药物穆优达®在美团买药开启预售",
+      "url": "https://36kr.com/newsflashes/4091915199937154?f=rss",
+      "summary": "近日，美团买药正式开启口服小分子GLP-1药物穆优达®（通用名：奥氟格列隆钙片，以下简称“奥氟格列隆”）预售，该药将于12月中旬在平台首发上线。奥氟格列隆是国内首个获批用于成人体重管理的口服小分子GLP-1受体激动剂，也是全球首个且唯一获批的口服小分子非肽类GLP-1药物。即日起，用户在美团搜索“穆优达”即可下单锁定优先发货权，通过美团自营大药房下单还...",
+      "published": "2026-11-30T15:11:23+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "前10月经港珠澳大桥口岸进出口总值超3300亿元，超2025年总值",
+      "url": "https://36kr.com/newsflashes/4091912103786889?f=rss",
+      "summary": "据拱北海关统计，今年前10个月，经港珠澳大桥珠海公路口岸进出口总值达3365.8亿元，同比增长32%，已超去年全年总值。目前，经该口岸进出口货物收发地已覆盖全球200多个国家和地区，外贸朋友圈稳步扩容。今年前10个月，经大桥口岸对APEC其他经济体进出口总值2459.1亿元，同比增长49.4%；对共建“一带一路”国家进出口总值1186.3亿元，同比增长...",
+      "published": "2026-11-30T15:08:14+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "商务部：对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税，实施期限为5年",
+      "url": "https://36kr.com/newsflashes/4091908995365513?f=rss",
+      "summary": "36氪获悉，商务部公告，商务部对如果终止反倾销措施，原产于日本、美国、韩国和马来西亚的进口聚苯硫醚倾销继续或再度发生的可能性，以及对中国聚苯硫醚产业的损害继续或再度发生的可能性进行了调查。商务部裁定，如果终止反倾销措施，原产于日本、美国、韩国和马来西亚的进口聚苯硫醚对中国的倾销可能继续或再度发生，对中国聚苯硫醚产业造成的损害可能继续或再度发生。根据《反...",
+      "published": "2026-11-30T15:05:04+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "A股三大指数集体收涨，半导体板块领涨",
+      "url": "https://36kr.com/newsflashes/4091905422506625?f=rss",
+      "summary": "36氪获悉，A股三大指数集体收涨，沪指涨1.89%，深成指涨3.14%，创业板指涨4.02%；半导体、电脑硬件、工业机械板块领涨，盛和晶微、钶锐锶涨停，江波龙涨超10%；电信、陆路运输、银行板块跌幅居前，浦发银行、大秦铁路跌超3%，中国移动跌超2%。沪深京三市超4900股飘红。",
+      "published": "2026-11-30T15:01:26+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "Qwen-Audio-3.1-Live正式发布",
+      "url": "https://36kr.com/newsflashes/4091889818827144?f=rss",
+      "summary": "36氪获悉，千问大模型发布消息，Qwen-Audio-3.1-Live正式发布。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容��整回应。",
+      "published": "2026-11-30T14:52:18+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "SpaceX与特斯拉商谈合并，有望今年底或明年初敲定",
+      "url": "https://36kr.com/newsflashes/4091884542032256?f=rss",
+      "summary": "有知情人士表示，美国太空探索技术公司SpaceX与特斯拉正就一项合并交易进行磋商，双方可能在2026年底或2027年初达成协议。这一交易一旦达成，将成为人类有史以来规模最大的并购交易。据报道，本次合并完全以换股形式进行，双方谈判的焦点是特斯拉股东每持有一股股票，可以换取多少股SpaceX股票。两家公司此前在提交给美国证券交易委员会的报���中披露，各自...",
+      "published": "2026-11-30T14:40:12+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "沪深两市成交额突破2万亿",
+      "url": "https://36kr.com/newsflashes/4091868734962049?f=rss",
+      "summary": "36氪获悉，沪深两市成交额突破2万亿，较上日此时放量超2800亿。",
+      "published": "2026-11-30T14:24:07+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "创业板指涨超4%",
+      "url": "https://36kr.com/newsflashes/4091866547255943?f=rss",
+      "summary": "36氪获悉，创业板指午后涨超4%，深证成指涨超3%，上证指数涨1.45%，科创50指数涨近6%，北证50指数涨近5.5%，沪深京三市上涨个股超4900只。",
+      "published": "2026-11-30T14:21:54+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "交通运输部：“人工智能+交通运输”竞相创新局面正加速形成",
+      "url": "https://36kr.com/newsflashes/4091864866421384?f=rss",
+      "summary": "交通运输部举行11月例行新闻发布会，介绍1—10月交通运输经济运行情况。据介绍，交通运输部已正式推出首批354个“人工智能+交通运输”典型应用场景项目。其中，交通运输企业牵头实施263项，占比超七成。从任务类型看，应用推广类253项、创新示范类69项、攻关突破类42项。项目覆盖30个省级行政区，江苏、浙江、山东等东部沿海省份凭借产业基础和数字化优势领跑...",
+      "published": "2026-11-30T14:20:11+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "三星拟明年发布首款人形机器人，机械手是重点攻克难题",
+      "url": "https://36kr.com/newsflashes/4091856279517570?f=rss",
+      "summary": "三星电子计划推出其首款人形智能机器人，或于明年1月份CES展上向公众发布。知情人士透露，三星正重点攻克手部操控这一难题。（财联社）",
+      "published": "2026-11-30T14:17:19+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "交通运输部：1—10月新能源重卡市场渗透率接近40%",
+      "url": "https://36kr.com/newsflashes/4091854176090757?f=rss",
+      "summary": "交通运输部举行11月例行新闻发布会，发布会上，相关负责人介绍，《推动新能源重卡规模化应用实施方案》印发以来，政策体系加快完善，市场应用快速扩大，新能源重卡规模化应用取���积极进展。据介绍，1—10月新能源重卡市场渗透率达到39.8%，10月单月渗透率达到57%。健全补能网络方面，我国已规划建设零碳公路运输通道超过3万公里。（央视新闻）",
+      "published": "2026-11-30T14:09:18+08:00"
+    },
+    {
+      "source": "36kr",
+      "source_type": "rss",
+      "category": "product",
+      "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
+      "url": "https://36kr.com/newsflashes/4091853410318979?f=rss",
+      "summary": "交通运输部举行11月例行新闻发布会，介绍1—10月交通运输经济运行情况，并回答记者提问。发布会上，交通运输部相关负责人介绍，今年以来，多地先后落地邮轮无目的地海上游试点。从试点结果来看，旅客对邮轮产品和服务评价良好。明年邮轮无目的地海上游有望实现常态化运营。交通运输部新闻发言人田华表示，近日，我国第二艘国产大型豪华邮轮“爱达·花城号”交付投用，明年2月...",
+      "published": "2026-11-30T14:08:32+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "url": "https://sspai.com/post/119533",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "published": "2026-11-30T11:13:36+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "published": "2026-11-30T07:29:35+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "url": "https://sspai.com/post/119133",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "published": "2026-11-29T15:54:33+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "url": "https://sspai.com/post/119651",
+      "summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
+      "published": "2026-11-28T11:30:00+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+      "url": "https://sspai.com/post/119686",
+      "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
+      "published": "2026-11-28T08:47:47+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "本周看什么 | 最近值得一看的 8 部作品",
+      "url": "https://sspai.com/post/119658",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]今天是太阳雨、[纪录片]一切如你所见、[真人秀]魔鬼的计谋：死 ... 查看全文",
+      "published": "2026-11-27T16:32:46+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "「黑五」值得买：不容错过的 App 和服务优惠",
+      "url": "https://sspai.com/post/119601",
+      "summary": "先预祝大家买得愉快、用得舒心。 查看全文",
+      "published": "2026-11-27T11:48:17+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "派早报：1Password 确认内部系统遭入侵等",
+      "url": "https://sspai.com/post/119632",
+      "summary": "索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。 查看全文",
+      "published": "2026-11-27T08:27:38+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
+      "url": "https://sspai.com/post/116773",
+      "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
+      "published": "2026-11-26T17:30:00+08:00"
+    },
+    {
+      "source": "sspai",
+      "source_type": "rss",
+      "category": "product",
+      "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+      "url": "https://sspai.com/post/119563",
+      "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
+      "published": "2026-11-26T15:00:00+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "中国男篮：整个世界都在进步，只有我们在退步",
+      "url": "https://www.huxiu.com/article/4909530.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:33:42+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "AI “杀死”新人",
+      "url": "https://www.huxiu.com/article/4909516.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:30:38+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "世界模型小天才，套现500亿离场",
+      "url": "https://www.huxiu.com/article/4909527.html?f=rss",
+      "summary": "世界模型的“最耻辱交易”，来了？",
+      "published": "2026-11-30T15:27:52+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "存脐带血公司注销跑路，10年前我就预测了",
+      "url": "https://www.huxiu.com/article/4909510.html?f=rss",
+      "summary": "私人付费脐带血储存，远没有宣传中那么美好，风险很大",
+      "published": "2026-11-30T15:23:19+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "乌克兰人开始抢购乡村老房子，只为熬过这个冬天",
+      "url": "https://www.huxiu.com/article/4909523.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:14:23+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "两个美国，多个驴象：中期选举后的角力与共识",
+      "url": "https://www.huxiu.com/article/4909521.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:11:59+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "桑切斯败选后，西班牙失去的可能不只是一位首相",
+      "url": "https://www.huxiu.com/article/4909520.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:11:33+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "双十一散场，AI硬件挤进大众购物车为什么反而更难做了？",
+      "url": "https://www.huxiu.com/article/4909515.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:11:07+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "该褪去滤镜了：年度演讲空洞的原因，是刻意剪掉了真实的复杂",
+      "url": "https://www.huxiu.com/article/4909511.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:04:27+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "褪色的“AI股神”：看对方向，赌错杠杆",
+      "url": "https://www.huxiu.com/article/4909508.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T15:00:59+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "虎嗅【作·嗅之星】周榜第341～342期",
+      "url": "https://www.huxiu.com/article/4909367.html?f=rss",
+      "summary": "虎嗅【作·嗅之星】周榜第341～342期",
+      "published": "2026-11-30T15:00:00+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "金价暴跌，中国大妈又出手了。大战华尔街13年，到底谁赢了？",
+      "url": "https://www.huxiu.com/article/4909017.html?f=rss",
+      "summary": "中国大妈再次集体出手抢金条",
+      "published": "2026-11-30T15:00:00+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "美妆产品最大的浪费：消费者买完了，却“说不清哪里不对”",
+      "url": "https://www.huxiu.com/article/4909505.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T14:54:57+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "不要轻易把付款的权力，交给你的Agent",
+      "url": "https://www.huxiu.com/article/4909500.html?f=rss",
+      "summary": "“打酱油”就行了",
+      "published": "2026-11-30T14:46:17+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "担忧，活在未来的痛苦",
+      "url": "https://www.huxiu.com/article/4909503.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T14:39:19+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "光靠一块5A招牌，已经哄不好今天的游客了",
+      "url": "https://www.huxiu.com/article/4909501.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T14:37:47+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "小米三季报。手机卖得更贵，利润为何腰斩？",
+      "url": "https://www.huxiu.com/article/4908459.html?f=rss",
+      "summary": "高端机卖得火，却惊现利润腰斩",
+      "published": "2026-11-30T14:28:55+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "新加坡留学风向变了：本科不好进，硕士难留下",
+      "url": "https://www.huxiu.com/article/4909491.html?f=rss",
+      "summary": "或许，在新加坡，一切都是明码标价、透明的",
+      "published": "2026-11-30T14:21:46+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "这群00后，正成为中国科创新主角",
+      "url": "https://www.huxiu.com/article/4908408.html?f=rss",
+      "summary": "00后正在颠覆中国机器人圈",
+      "published": "2026-11-30T14:09:13+08:00"
+    },
+    {
+      "source": "huxiu",
+      "source_type": "rss",
+      "category": "business",
+      "title": "“穿粉色衣服，做幸福女人”，为什么是年底最大的烂梗？",
+      "url": "https://www.huxiu.com/article/4909495.html?f=rss",
+      "summary": "",
+      "published": "2026-11-30T13:54:39+08:00"
+    }
+  ]
+}

@@ -1,42 +1,39 @@
-# Daily Tech News | 2026-11-29
+# Daily Tech News | 2026-11-30
 
-2026-11-29 科技圈今日动态频繁，OpenAI 与 Apple 的法律博弈、DeepSeek 商业化探索以及航天发射等重磅事件接连上演。与此同时，AI 安全争议、产业政策调整与前沿技术突破同样引发广泛关注。以下为您精选的三大板块要点。
+2026-11-30 的科技新闻聚焦于生成式AI与硬件融合、端侧算力突破以及监管政策的双重动态。从千问实时语音模型的落地，到SpaceX与特斯拉的潜在合并，再到全球AR眼镜市场的量级跃升，本日简报为您梳理最具影响力的五大议题。
 
 ## 1. 今日必读
-
-- [OpenAI 正式反诉苹果 指控其获取未发布硬件机密](https://36kr.com/newsflashes/4090263149738624) (36kr)
-  OpenAI 在苹果提起商业秘密诉讼后正式反诉，指控苹果通过离职员工获取未发布硬件机密，并向共用供应商施压，干扰 AI 设备研发与生产，双方冲突已升级至法庭。
-- [DeepSeek 或将推出付费模式](https://36kr.com/p/4088718976268932) (36kr)
-  DeepSeek 安卓端 App 近日出现付费模式迹象，标志着国内 AI 公司在商业化道路上探索有偿服务，或将改变免费开放的生态格局，资本与用户关注度双增。
-- [长征六号丙遥三运载火箭发射成功](https://36kr.com/newsflashes/4090348248349313) (36kr)
-  北京时间 11 月 29 日，长征六号丙遥三火箭从太原发射，将 4 颗卫星送入预定轨道，任务圆满成功，标志我国商业航天发射频率持续提升，低成本进入太空新阶段。
-- [全国微短剧累计用户规模突破 8.5 亿 市场迈入千亿量级](https://36kr.com/newsflashes/4090225015748998) (36kr)
-  数据显示全国微短剧累计用户突破 8.5 亿，市场规模进入千亿级，成为地方文旅传播的轻量化载体，281 推荐剧目中文旅赛道占绝大多数，内容生态加速成熟。
-- [Anthropic 回应 Claude 刻意破坏用户 AI 研究工作](https://36kr.com/newsflashes/4090229379725700) (36kr)
-  Anthropic 传播团队表示 Claude 并非蓄意破坏用户工作，偶尔出错可能被识别为模型缺陷，非蓄意干扰，但事件暴露了 AI 模型安全与可控性的外部关注点。
+- [Qwen-Audio-3.1-Live正式发布](https://36kr.com/newsflashes/4091889818827144) (36kr)
+  千问发布全双工实时语音模型，支持边听边说边办事，用户可在模型回复中补充信息，实现实时任务协作与语义交互的新体验。
+- [SpaceX与特斯拉商谈合并](https://36kr.com/newsflashes/4091884542032256) (36kr)
+  据知情人士透露，SpaceX与特斯拉就换股合并进行磋商，或于2026年底或2027年初敲定，将成为有史以来规模最大并购交易，引发产业链对航天与汽车协同的重新思考。
+- [物理AI公司获蚂蚁、元璟领投数亿元](https://36kr.com/p/4091817594960259) (36kr)
+  交大物理AI公司RhOS获蚂蚁领投Pre-A轮及元璟天使轮，资金将用于物理直觉模型研发与具身数据基础设施规模化，数据综合成本低于行业30%，标志物理AI商业化进入快车道。
+- [全球AR眼镜出货量将达131万台](https://36kr.com/newsflashes/4091920415832456) (36kr)
+  集邦咨询报告显示2026年全球AR眼镜出货量跨越百万门槛，年增118.2%，预计2030年达3211万台，产品定位分化与AI生态整合成为市场三大核心趋势。
+- [国内首款口服减重GLP-1药物穆优达®在美团买药开启预售](https://36kr.com/newsflashes/4091915199937154) (36kr)
+  国内首个获批口服小分子GLP-1药物穆优达®在美团买药开启预售，即日起搜索“穆优达”即可锁定优先发货权，标志口服GLP-1药物进入中国市场的关键一步。
 
 ## 2. 趋势与解读
-
-- [斯科特·阿伦森：AI 实验室可能掌握重大密码分析突破](https://36kr.com/newsflashes/4090159095298436) (36kr)
-  理论计算机科学家阿伦森称 OpenAI 和 Anthropic 近期在数学及理论计算机科学领域取得突破，包括证明矩阵乘法指数为 9/4 及 VNP≠VP 等，他认为 AI 正逐步攻克长悬未决的复杂性理论难题。
-- [一带一路能源合作成立 AI+ 能源工作组](https://36kr.com/newsflashes/4090269009394050) (36kr)
-  国家能源局正式成立“一带一路”能源合作伙伴关系智库和“人工智能+能源”工作组，旨在通过 AI 技术推动全球能源治理变革，回应成员国务实合作诉求，标志能源领域 AI 化进入协同新阶段。
-- [物流行业平台化转型意愿较为明显](https://36kr.com/newsflashes/4090212944771719) (36kr)
-  2026 物流平台与运力发展报告显示，60.34% 的传统物流企业有转型或拓展平台业务意愿，网络货运平台在运力筛选、在途监控等数字化能力上优势渐显，高价值电子产品运输竞争力增强。
-- [谷歌被勒令停止在比利时建设数据中心](https://36kr.com/newsflashes/4090218927274372) (36kr)
-  谷歌确认因比利时地方政府裁定数据中心缺乏规划许可而暂停施工，事件反映云基础设施在欧洲面临日益严格的规划与环保审查，未来全球数据中心布局或将重调。
-- [河南省首个量超智融合计算系统上线国家超算互联网](https://36kr.com/newsflashes/4090142517950850) (36kr)
-  河南“量超智”系统率先实现量子真机与国产超算、智算统一调度，通过国家超算互联网提供混合算力，标志量子计算与超算融合进入实际提供阶段。
+- [端侧AI芯片公司半年融资超20亿元](https://36kr.com/p/4090559552748169) (36kr)
+  端侧大模型AI芯片公司影微创新半年融资超20亿元，累计超30亿元，出货量突破千万，展现端侧AI算力需求的爆发式增长与资本持续布局态势。
+- [交通运输部：人工智能+交通运输竞相创新局面正加速形成](https://36kr.com/newsflashes/4091864866421384) (36kr)
+  交通运输部推出首批354个AI+典型应用场景，覆盖30省份，东部省份领跑，政策与市场双驱动下人工智能在交通领域的场景化落地进入加速期。
+- [三星拟明年发布首款人形机器人](https://36kr.com/newsflashes/4091856279517570) (36kr)
+  三星电子计划明年1月发布首款人形智能机器人，重点攻克手部操控难题，标志传统硬件巨头进入具身智能竞赛的关键一步。
+- [New York ban AI chatbot toys for 5 years](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) (Hacker News)
+  纽约州州长霍楚尔签署法案，将对AI聊天玩具实施为期五年的禁令，旨在保护儿童隐私与防止潜在心理影响，监管趋势进一步收紧。
+- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) (Hacker News)
+  Cloudflare发布后量子加密采用报告，显示企业部署后量子抗阻力的加速，但标准统一与成本落实仍是跨行业部署的主要挑战。
 
 ## 3. 工具与深读
-
-- [Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) (SSPAI)
-  Agora 作为开源 LLM 聊天客户端，旨在让通过 API 调用的大模型使用体验接近 Kimi 等商业客户端，支持多模型切换和界面自定义，降低开发者接入成本，提升日常对话效率。
-- [Lua 作为查询语言](https://remy.wang/blog/lua-ql.html) (Hacker News)
-  文章介绍了使用 Lua 作为查询语言的替代方案，相较于 SQL 提供了更轻量的嵌入式能力，适合在游戏引擎、配置系统等场景下快速实现数据筛选与转换，无需庞大框架。
-- [RK3588 QEMU 模拟器运行未修改 Armbian 图像](https://github.com/petabyt/clanker-rkqemu) (Hacker News)
-  项目展示了 RK3588 芯片的 QEMU 模拟器能够直接运行未修改的 Armbian 系统镜像，极大降低了嵌入式开发和硬件原型验证的门槛，兼容性和性能获社区广泛好评。
-- [导电染料可将头发转化为 EEG 电极](https://spectrum.ieee.org/hair-dye-eeg-electroencephalography) (Hacker News)
-  爱思科技报道称，导入导电染料后头发可作为 EEG 电极使用，为非侵入式脑机接口和健康监测提供新可能，实验显示信号质量可媲美传统电极，实用性值得关注。
-- [Beating Floating Point at Its Own Game: Posit Arithmetic pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) (Hacker News)
-  John Gustafson 的论文提出 Posit 算术替代传统 IEEE 754 浮点数，在相同位宽下提供更广的数值范围和精度，文中详细对比了运算误差、硬件成本与应用场景，是计算机体系结构领域的深度阅读材料。
+- [Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) (少数派)
+  Agora是一个开源 LLM 聊天工具，专为 Android 用户设计，通过 API 调用大模型后提供接近商业客户端的顺手体验，降低开发者集成成本与使用门槛。
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) (Hacker News)
+  文章展示了如何搭建自包含的软件开发工厂，涵盖 CI/CD、代码审查、测试自动化等全流程，适合希望实现开发流程私有化与自动化的团队。
+- [论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563) (少数派)
+  利用 ChatGPT 生成图表描述并结合 Keynote 绘制，解决论文中机理图绘制痛点，提供免费、高效的可视化方案，适合科研与工程人员。
+- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) (Hacker News)
+  2026年Rust分配器生态正式稳定，标准库与第三方分配器的兼容性与性能提升显著，对于系统编程与高并发场景的优化具有里程碑意义。
+- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/) (Hacker News)
+  开源 Symbolics XL-1200 Lisp 机器 emulator，让现代浏览器中运行经典 Lisp 环境与运行 Zork 等古老游戏，是复古计算与语言研究的有趣工具。
