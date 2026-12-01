@@ -1,39 +1,39 @@
-# Daily Tech News | 2026-11-30
+# Daily Tech News | 2026-12-01
 
-2026-11-30 的科技新闻聚焦于生成式AI与硬件融合、端侧算力突破以及监管政策的双重动态。从千问实时语音模型的落地，到SpaceX与特斯拉的潜在合并，再到全球AR眼镜市场的量级跃升，本日简报为您梳理最具影响力的五大议题。
+2026年12月1日，科技领域呈现AI与产业深度融合、硬件供应链动态调整两大态势。本简报从今日必读、趋势解读与工具深读三个维度，为您梳理当日最值得关注的技术动态与行业脉络。
 
 ## 1. 今日必读
-- [Qwen-Audio-3.1-Live正式发布](https://36kr.com/newsflashes/4091889818827144) (36kr)
-  千问发布全双工实时语音模型，支持边听边说边办事，用户可在模型回复中补充信息，实现实时任务协作与语义交互的新体验。
-- [SpaceX与特斯拉商谈合并](https://36kr.com/newsflashes/4091884542032256) (36kr)
-  据知情人士透露，SpaceX与特斯拉就换股合并进行磋商，或于2026年底或2027年初敲定，将成为有史以来规模最大并购交易，引发产业链对航天与汽车协同的重新思考。
-- [物理AI公司获蚂蚁、元璟领投数亿元](https://36kr.com/p/4091817594960259) (36kr)
-  交大物理AI公司RhOS获蚂蚁领投Pre-A轮及元璟天使轮，资金将用于物理直觉模型研发与具身数据基础设施规模化，数据综合成本低于行业30%，标志物理AI商业化进入快车道。
-- [全球AR眼镜出货量将达131万台](https://36kr.com/newsflashes/4091920415832456) (36kr)
-  集邦咨询报告显示2026年全球AR眼镜出货量跨越百万门槛，年增118.2%，预计2030年达3211万台，产品定位分化与AI生态整合成为市场三大核心趋势。
-- [国内首款口服减重GLP-1药物穆优达®在美团买药开启预售](https://36kr.com/newsflashes/4091915199937154) (36kr)
-  国内首个获批口服小分子GLP-1药物穆优达®在美团买药开启预售，即日起搜索“穆优达”即可锁定优先发货权，标志口服GLP-1药物进入中国市场的关键一步。
+- [DeepSeek开源生产级昇腾推理代码](https://36kr.com/newsflashes/4093652279902724?f=rss) (36kr)
+  DeepSeek正式开源DeepInfer在华为昇腾平台上的生产级推理代码，系统优化了核心算子、通信与内存管理、推理流程与任务调度。这将显著降低国内AI算力门槛，促进国产硬件生态繁荣与模型落地效率。
+- [美光在韩招聘HBM研发人员，挖角三星、SK海力士](https://36kr.com/newsflashes/4093644830491394?f=rss) (36kr)
+  美光科技在首尔直接招聘HBM核心研发人员，涵盖首席设计架构师、信号与电源完整性工程师、静电放电工程师，直接瞄准三星与SK海力士。该举动彰显存储芯片竞争加剧，对AI加速器供应链产生深远影响。
+- [蔚来李斌：汽车行业将是AI最大的应用产业，蔚来AI Native CBU变革已显成效](https://36kr.com/newsflashes/4093641197945352?f=rss) (36kr)
+  蔚来创始人李斌表示，智能电动汽车是规模最大、价值最高的物理AI产品，汽车行业将成为AI最大应用产业。蔚来AI Native CBU变革已在研发、供应链、用户服务等场景落地并显现成效，标志着产业AI化加速。
+- [影石发布Ace Pro 3](https://36kr.com/newsflashes/4093630936662533?f=rss) (36kr)
+  Insta360发布Ace Pro 3运动相机，支持多焦段可换镜头、智能自动对焦与可变光圈。打破传统相机焦点局限，提升运动影像创作灵活性，或将重塑消费级相机竞争格局。
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/) (Hacker News)
+  Cloudflare开源其System One提取模型，实现开放权重。增强边缘AI可访问性，降低延迟与隐私风险，挑战闭源模型壁垒，推动端侧大模型普及与部署民主化。
 
 ## 2. 趋势与解读
-- [端侧AI芯片公司半年融资超20亿元](https://36kr.com/p/4090559552748169) (36kr)
-  端侧大模型AI芯片公司影微创新半年融资超20亿元，累计超30亿元，出货量突破千万，展现端侧AI算力需求的爆发式增长与资本持续布局态势。
-- [交通运输部：人工智能+交通运输竞相创新局面正加速形成](https://36kr.com/newsflashes/4091864866421384) (36kr)
-  交通运输部推出首批354个AI+典型应用场景，覆盖30省份，东部省份领跑，政策与市场双驱动下人工智能在交通领域的场景化落地进入加速期。
-- [三星拟明年发布首款人形机器人](https://36kr.com/newsflashes/4091856279517570) (36kr)
-  三星电子计划明年1月发布首款人形智能机器人，重点攻克手部操控难题，标志传统硬件巨头进入具身智能竞赛的关键一步。
-- [New York ban AI chatbot toys for 5 years](https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot) (Hacker News)
-  纽约州州长霍楚尔签署法案，将对AI聊天玩具实施为期五年的禁令，旨在保护儿童隐私与防止潜在心理影响，监管趋势进一步收紧。
-- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) (Hacker News)
-  Cloudflare发布后量子加密采用报告，显示企业部署后量子抗阻力的加速，但标准统一与成本落实仍是跨行业部署的主要挑战。
+- [具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4093524118422281?f=rss) (36kr)
+  WISE2026大会聚焦具身智能，指出其从认知向交互转型，车辆与机器人等物理平台为首批落地场景。这标志着AI从纯文本生成向具身行动转变，将重塑产业自动化与服务形态。
+- [The Exponential Rise of Agent Instruction Files](https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html) (Hacker News)
+  AI Agent指令文件呈指数级增长，标志从提示词驱动向结构化任务编排转变。可靠的多Agent协作、自动化复杂工作流成为可能，但也引发对对齐性、安全性与可解释性的新思考。
+- [初步评估：Anthropic的Lattice密码学发现](https://cirg.org/statements/1/) (Hacker News)
+  Anthropic发布Lattice密码学初步评估，探索数学结构抗量子能力。虽仍早期研究，但凸显学术界与产业界对后量子密码学的关注，或将影响未来密码协议的设计与部署。
+- [从行业关键词看2026商业脉络](https://36kr.com/p/4093557312029188?f=rss) (36kr)
+  43位商业大咖2026关键词共识指向AI从问答向任务完成的转型。产业特定应用加速落地，反映企业从实验探索向规模化部署的关键跃迁，关键词组合揭示了各行业的真实优先级。
+- [太空算力爆火一年：从哪里来，要到哪里去](https://36kr.com/p/4093547699208713?f=rss) (36kr)
+  2026年空间算力爆发，卫星星座与轨道数据中心旨在降低延迟、实时处理全球数据。商业航天与算力基础设施的深度融合正重塑全球网络布局，但面临频谱、能源与监管等多重挑战。
 
 ## 3. 工具与深读
-- [Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773) (少数派)
-  Agora是一个开源 LLM 聊天工具，专为 Android 用户设计，通过 API 调用大模型后提供接近商业客户端的顺手体验，降低开发者集成成本与使用门槛。
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) (Hacker News)
-  文章展示了如何搭建自包含的软件开发工厂，涵盖 CI/CD、代码审查、测试自动化等全流程，适合希望实现开发流程私有化与自动化的团队。
-- [论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563) (少数派)
-  利用 ChatGPT 生成图表描述并结合 Keynote 绘制，解决论文中机理图绘制痛点，提供免费、高效的可视化方案，适合科研与工程人员。
-- [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) (Hacker News)
-  2026年Rust分配器生态正式稳定，标准库与第三方分配器的兼容性与性能提升显著，对于系统编程与高并发场景的优化具有里程碑意义。
-- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/) (Hacker News)
-  开源 Symbolics XL-1200 Lisp 机器 emulator，让现代浏览器中运行经典 Lisp 环境与运行 Zork 等古老游戏，是复古计算与语言研究的有趣工具。
+- [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) (Hacker News)
+  开源GUI工具辅助优化和验证AI编码代理生成的文本。提升代码可读性、捕获逻辑错误，提供交互式反馈循环，有效降低开发者使用编码助手的迭代成本与调试时间。
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) (Hacker News)
+  Linux内核文件系统更新修复AI相关性能瓶颈与代码风格合规性。增强嵌入式/边缘设备上AI工作负载的稳定性，体现操作系统层面对机器学习 pipeline 的优化与适配。
+- [Advent of Code 2026](https://adventofcode.com/2026) (Hacker News)
+  Advent of Code 2026年度编程挑战赛开启，12月1日至25日每日提供语言无关的算法谜题。适合提升编程技巧、面试备赛及社区协作，拥有全球排行榜与丰富生态，是技术人士冬季必修课。
+- [从存起来到跑起来 如何用 AI 卡片工作台盘活你的旧笔记](https://sspai.com/post/119669) (SSPAI)
+  教程介绍利用AI卡片工作台唤醒沉睡笔记。通过大模型提取、重组与重新生成，将过往碎片转化为可行动的洞察或内容，提供实用工作流技巧，帮助用户高效利用历史知识资源。
+- [思维导图：要自己画，不要读别人的](https://sspai.com/post/119533) (SSPAI)
+  主张自主创建思维导图而非消费现有图谱。主动绘图有助于更好编码思维、增强记忆保持与个性化知识结构，可通过手绘或轻量工具实现，提升学习与规划效率。
