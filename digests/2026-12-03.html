@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tech News | 2026-12-03</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-primary: #f3f4f6;
+            --bg-secondary: #ffffff;
+            --bg-tertiary: #f9fafb;
+            --border: #e5e7eb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --accent: #f97316;
+            --accent-hover: #ea580c;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .back-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        .header-date {
+            font-size: 14px;
+            color: var(--text-secondary);
+            font-family: monospace;
+        }
+
+        /* Main */
+        main {
+            flex: 1;
+            padding: 40px 0;
+        }
+
+        .digest-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .digest-content {
+            padding: 32px;
+        }
+
+        /* Content Styles */
+        .digest-content h1 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        .digest-content h2 {
+            font-size: 18px;
+            margin: 32px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-primary);
+        }
+
+        .digest-content p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        .digest-content ul {
+            padding-left: 20px;
+            margin-bottom: 24px;
+        }
+
+        .digest-content li {
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+        }
+
+        .digest-content a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .digest-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            padding: 32px 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+            background: var(--bg-secondary);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-inner">
+                <a href="../index.html" class="back-link">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Daily Tech News
+                </a>
+                <span class="header-date">2026-12-03</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article class="digest-item">
+                <div class="digest-content">
+                    <h1>Daily Tech News | 2026-12-03</h1>
+<p>2026年12月3日，科技界聚焦量子安全、AI硬件与跨平台工具三大热点。美国国家安全局发出后量子密码学过渡警报，提醒各国加密体系的紧迫性；亚马逊宣布计划2027年推出第四代AI训练芯片，算力跃升10倍；与此同时，开源轻量代码编辑器Huncrow凭纯Go内核引发关注。以下是当日精选要点。</p>
+<h2>1. 今日必读</h2>
+<ul>
+<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA后量子密码学过渡</a> (Hacker News)
+    NSA建议立即过渡后量子密码学，保障国家密钥安全。</li>
+<li><a href="https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880">Nvidia携SpaceX发射数据中心</a> (Hacker News)
+    Nvidia携SpaceX将数据中心送入轨道，推动太空云基础设施新布局。</li>
+<li><a href="https://deepmind.google/models/gemma/cellgemma/">CellGemma癌症研究模型</a> (Hacker News)
+    DeepMind CellGemma模型专注癌症治疗发现，加速生物医学AI研究。</li>
+<li><a href="https://36kr.com/newsflashes/4095075737256713">鸿海系统网络攻击</a> (36kr)
+    鸿海系统遭网络攻击，55GB敏感数据被暗网组织声称窃取，引发供应链安全关注。</li>
+<li><a href="https://36kr.com/newsflashes/4094991098151427">AMD服务器CPU市场预测</a> (36kr)
+    AMD预测2030年服务器CPU市场达2200亿美元，Agentic AI成主要驱动力。</li>
+</ul>
+<h2>2. 趋势与解读</h2>
+<ul>
+<li><a href="https://www.v2ex.com/t/1261432">Huncrow纯Go编辑器</a> (V2EX)
+    Huncrow纯Go渲染跨平台编辑器，挑战Electron体系，体现原生性能新趋势。</li>
+<li><a href="https://36kr.com/newsflashes/4095018138452743">亚马逊第四代AI芯片</a> (36kr)
+    亚马逊计划2027年推出第四代AI训练芯片，算力提升10倍，芯片竞争白热化。</li>
+<li><a href="https://36kr.com/newsflashes/4095050277159687">韩国AI公共服务</a> (36kr)
+    韩国推出基于国产AI模型的公共服务，展示政府AI应用与数字治理新路径。</li>
+<li><a href="https://www.infoq.cn/article/9uzbbB9UVpvkRs5wgKXc?utm_source=rss&amp;utm_medium=article">Discord Rust重写客户端</a> (InfoQ)
+    Discord采用Zed GPU框架并用Rust重写客户端，提升渲染性能与安全性，反映Rust在主流软件的渗透。</li>
+<li><a href="https://jonchurch.com/npm-global-trend/">NPM月下载破万亿</a> (Hacker News)
+    NPM月下载量突破1万亿，彰显开源生态规模与JavaScript开发的持续繁荣。</li>
+</ul>
+<h2>3. 工具与深读</h2>
+<ul>
+<li><a href="https://www.v2ex.com/t/1261517">Vidzer媒体播放器</a> (V2EX)
+    Vidzer v1.2.2发布，支持Emby/Jellyfin/Plex等媒体源，跨平台视频播放新选择。</li>
+<li><a href="https://www.v2ex.com/t/1261435">Mokubo资产管理工具</a> (V2EX)
+    Mokubo个人资产管理工具覆盖Web/桌面/移动多端，帮助用户聚合分散的金融资产。</li>
+<li><a href="https://www.infoq.cn/article/vPghRai4omGroxscZtx4?utm_source=rss&amp;utm_medium=article">.NET 11发布</a> (InfoQ)
+    .NET 11发布，C# 15引入联合类型，原生AOT CLI宿主，MAUI默认启用CoreCLR，提升跨平台开发效率。</li>
+<li><a href="https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&amp;utm_medium=article">Claude Code代码评审</a> (InfoQ)
+    Anthropic详解Claude Code实现代码评审自动化，AI辅助开发流程加速，提升代码质量效率。</li>
+<li><a href="https://www.infoq.cn/article/8UYHRlc2NzqMbquWJxcU?utm_source=rss&amp;utm_medium=article">LinkedIn Celeborn优化Spark</a> (InfoQ)
+    LinkedIn借助Apache Celeborn将Spark Shuffle失败率从750降至20，大幅优化大数据管道稳定性与性能。</li>
+</ul>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Daily Tech News · 由 GLM-5.1 自动生成
+        </div>
+    </footer>
+</body>
+</html>
