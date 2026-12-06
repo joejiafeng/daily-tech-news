@@ -1,42 +1,39 @@
-# Daily Tech News | 2026-12-05
+# Daily Tech News | 2026-12-06
 
-2026-12-05 的科技简报带您回顾今日关键动态。从抗量子密码的产业落地到生成式AI的安全边界，再到硬件创新与开源工具的突破，本期内容涵盖产业、技术与趋势三个维度的核心资讯。
+导语：2026-12-06 科技简报 brings you the most impactful developments from today's multi-source tech news. From breakthroughs in post-quantum cryptography and AI healthcare to open-source model milestones and industry policy shifts, this roundup captures the key results shaping the industry's trajectory.
 
 ## 1. 今日必读
-
-- [浙大量子安全团队重构密码体系获超亿融资已接入国家电网](https://36kr.com/p/4098771042878469?f=rss) (36kr)
-  抗量子密码公司杭州量安完成超亿元B轮及B+轮融资，涵盖核心技术研发、芯片及安全大模型，已接入国家电网，标志PQC技术进入关键基础设施落地阶段。
-- [AI、量子计算发展速度超预期，渣打将2027至2030年比特币价格预期砍半](https://36kr.com/newsflashes/4098664255734792?f=rss) (36kr)
-  渣打银行下调2027-2030年比特币价格预测一半，指出AI与量子计算的快速发展对比特币持仓构成新风险，显示宏观层面对科技进步的资产定价影响。
-- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) (Hacker News)
-  启用后量子密码导致Git和SSH连接异常，暴露出PQC标准从实验到实际部署的兼容性与性能挑战，提醒工程师需逐步迁移而非全盘切换。
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) (Hacker News)
-  安全研究证实Claude模型仍易受早期越狱技术利用，说明大模型安全防御仍有短板，提醒开发者在部署前进行红队测试。
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (Hacker News)
-  OpenAI数学预印本声称用Khovanov同调平滑证明了四维球的平滑Poincaré猜想，若验证成立将是计算几何的里程碑，展示AI在数学研究中的新范式。
+- [浙大量子安全团队重构密码体系获超亿融资已接入国家电网](https://36kr.com/p/4098771042878469) (36kr)  
+  浙大量子安全团队成立的杭州量安科技近完成超亿元B+B+轮融资，投资方含中国电气装备科创基金等，将重点用于抗量子计算密码技术研发并已接入国家电网，标志国产后量子密码体系向关键基础设施落地关键一步。  
+- [AI有望辅助肾癌早期筛查成功识别13例确诊案例](https://36kr.com/newsflashes/4100270616396802) (36kr)  
+  英国剑桥大学研究人员利用新开发AI工具复核肾癌筛查试验中近4000例CT影像，成功识别全部13例已确诊肾癌，这项技术有望用于辅助肾癌早期筛查，提升诊断敏感性。  
+- [MiniMax H3开源视频模型四个月下载量突破2亿](https://36kr.com/newsflashes/4100359782532105) (36kr)  
+  MiniMax创始人闫俊杰公布H3开源视频模型开放权重累计下载量突破2.05亿次，成为当前最活跃开源视频生态，过去两个月下载量呈爆发式增长，近30天均速达26次/秒，衍生出1893个生态项目。  
+- [多地出台智能网联汽车产业新政加速布局L3L4级高阶自动驾驶](https://36kr.com/newsflashes/4100124058665987) (36kr)  
+  多地近期发布支持智能网联汽车产业的新政，广东将听证会推动车规级芯片、智能传感器、感知通信等关键技术突破，山东发布行动计划，旨在加速L3、L4级高阶自动驾驶商业化布局，产业链协同效应显著。  
+- [英国政府选定Quantinuum推进容错量子计算英国投入20亿计划关键一步](https://36kr.com/newsflashes/4100090304759042) (36kr)  
+  英国政府向全栈量子计算龙头Quantinuum授予合同，在英国搭建量子计算开发平台，是英国打造本土大规模容错量子计算机的第一步，也是其最高20亿英镑量子技术投入计划的关键落地。  
 
 ## 2. 趋势与解读
-
-- [五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段](https://36kr.com/p/4097828190143488?f=rss) (36kr)
-  五一视界发布AES 7 AI原生场景底座及AperData无本体采集产品，启动地球克隆计划W5阶段，标志物理AI从实验向大规模商业化场景落地的关键跨越。
-- [36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资](https://36kr.com/p/4097308810003457?f=rss) (36kr)
-  北大类脑芯片实验室孵化的维泛智能获数亿元天使轮，聚焦“大小脑”融合芯片，推动具身智能从仿真向物理实体的硬件加速与商业化落地。
-- [字节Seed首次分享大模型技术思考和路线](https://36kr.com/p/4096279477109254?f=rss) (36kr)
-  字节Seed管理层阐述不蒸馏策略，指出蒸馏价值递减且阻碍团队获得连贯模型迭代能力，反映大模型训练路线的内部博弈与生态考量。
-- [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno) (Hacker News)
-  文章回顾Deno生态的衰退原因，包括安全模型、运行时复杂度及Node.js的持续占位，提醒JavaScript运行时领域的竞争格局正在重塑。
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) (Hacker News)
-  探讨生成式AI带来的知识积累与责任转移问题，指出企业在AI应用中需正视长期的知识储备与伦理成本，而非仅追求短期产出。
+- [OpenSSH引入后量子抗性加密算法ML-DSA87标志主流协议进入后量子时代](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) (Hacker News)  
+  OpenSSH近期提交的引入复合ML-DSA 87 / ECDSA p384算法支持，标志着SSH协议正式迈向后量子抗性，推动关键网络基础设施提前适配抗量子计算威胁。  
+- [代理记忆的根本趋势规模比算法更重要](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) (Hacker News)  
+  该文探讨了大型AI代理中记忆机制的演变，论证了随着模型规模扩大，获取和利用外部知识的效率已超越精心设计的内部算法，指明了Agent开发的核心方向。  
+- [利用他人表示的旋转与全局缩放](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (Hacker News)  
+  斯坦福Hazy Research提出Plato's Key，通过旋转和全局缩放让LLM更高效地利用他人的表示空间，代表了跨模型表示迁移和知识重用的新范式，提升了零样本泛化能力。  
+- [编码代理专为庞大代码库设计](https://mistral.ai/products/vibe/) (Hacker News)  
+  Mistral推出Vibe，作为专为处理庞大代码库设计的编码代理，展示了AI在软件开发中从辅助任务向大规模代码理解、重构和生成的转变趋势。  
+- [后量子密码行业共识Anthropic与OpenAI联合声明](https://www.anthropic.com/news/joint-statement-cryptography) (Hacker News)  
+  Anthropic 和 OpenAI 发布联合声明，概述了最近的密码学突破，显示行业在后量子密码、安全协议等方面的合作共识，旨在统一前沿安全研究方向。  
 
 ## 3. 工具与深读
-
-- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) (Hacker News)
-  BetterSPICE 提供免费开源电路仿真功能，支持多种器件模型，适合高校教学与硬件工程师快速验证电路设计，无需昂贵商业许可证。
-- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) (Hacker News)
-  Tinybrowser 演示了纯 JavaScript 实现的浏览器引擎，作为一个实验性项目展示了 WebAssembly 与浏览器核心功能的可能性，值得前端爱好者深入探索。
-- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) (Hacker News)
-  指南详细介绍了如何使用现代椭圆曲线算法查找、更新 SSH 和 PGP 密钥，提升身份认证安全性，是系统管理员进行密钥管理的实用教程。
-- [Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA](https://nand2mario.github.io/posts/2026/z86/) (Hacker News)
-  作者基于 FPGA 实现了一个支持外置顺序的 x86 CPU（Z86），文章深入剖析了流水线、缓存一致性与指令调度的挑战，是硬件工程师的深度案例参考。
-- [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) (Hacker News)
-  Anthropic 发布的研究框架系统评估大模型能力边界，帮助研究者与企业科学衡量模型性能与成本的平衡点，是AI实验室的方法论值得一读的深度文章。
+- [BoltDisplay免拆机工具让旧款5K iMac变身外接显示器5K60Hz4:4:4](https://www.v2ex.com/t/1262405) (V2EX)  
+  开发者推出BoltDisplay，专注免拆机、免采集棒将2014-2020款27寸5K iMac作为外接显示器，支持5K 60Hz和4:4:4色彩，无需硬件改造，既延长旧设备生命又降低外接显示器成本。  
+- [OpenBridge工业 UI 的现代标准提供统一组件与交互规范](https://www.openbridge.no) (Hacker News)  
+  OpenBridge 发布工业界面的现代标准，提供统一的组件库、交互模式和数据绑定规范，旨在降低工业控制界面的开发门槛，提升跨平台兼容性与维护效率。  
+- [MAI Transcribe 2.5微软 AI 语音识别新版前沿语音转文字技术](https://microsoft.ai/news/mai-transcribe-2-5/) (Hacker News)  
+  微软发布 MAI Transcribe 2.5，作为语音识别的新前沿，在转写精度、实时延迟和多语言支持方面显著提升，可广泛应用于会议转录、内容创作及无障碍访问等场景。  
+- [Unlimited SVG Works将视觉世界投影到 SVG-Anything开启无限矢量化创作](https://github.com/baidu/Unlimited-SVG/) (Hacker News)  
+  项目展示将视觉世界实时投影到 SVG-Anything 的技术，实现了图像、视频内容的无损矢量化转换，为创意设计、动态图形和交互艺术提供全新可能。  
+- [浏览器扩展合集实用而有趣的7款浏览器扩展涵盖生产力广告屏蔽界面美化](https://sspai.com/post/120053) (SSPAI)  
+  SSPAI 编辑搜集了 7 款值得一试的浏览器扩展，包括广告屏蔽、生产力提升、界面美化等类别，兼实用与趣味，帮助用户定制轻量化浏览体验。
