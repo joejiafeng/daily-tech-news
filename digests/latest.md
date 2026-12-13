@@ -1,39 +1,39 @@
-# Daily Tech News | 2026-12-11
+# Daily Tech News | 2026-12-13
 
-今日科技新闻简报，聚焦AI估值飙升、监管合规突破以及实用开发工具的最新动态。从DeepSeek的千亿美元IPO备案到轻量级原生App的涌现，本报带您快速了解本日科技圈的核心脉搏与趋势脉络。
+2026-12-13 brings a wave of AI acceleration, energy infrastructure upgrades, and developer tool innovations. From GPT-6.3 Astra's massive adoption to large-scale long-duration storage breakthroughs, this week's tech landscape reflects rapid convergence between model capability and real-world deployment.
 
 ## 1. 今日必读
-- [DeepSeek weighs $250B IPO](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) (Hacker News)
-  DeepSeek eyes a $250 billion IPO by early February, underscoring the explosive valuation of Chinese AI startups and the country’s push to crown a generative AI champion on the global stage.
-- [OpenAI/Anthropic reply to EU AI Office](https://36kr.com/newsflashes/4107780323673605) (36kr)
-  OpenAI and Anthropic submitted responses to the EU AI Office’s information requests, marking the first major compliance test under the EU AI Act and shaping future global AI governance.
-- [GitLab prompt injection incident](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) (Hacker News)
-  GitLab inadvertently deployed a prompt injection vulnerability across all instances, highlighting escalating security risks as AI-assisted coding integrates deeper into development workflows.
-- [Anthropic CEO backs TRACE Act against open LLMs](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) (Hacker News)
-  Anthropic’s CEO advocates for the TRACE Act to restrict open-source large language models, igniting debate over AI safety versus open innovation and the future of accessible AI research.
-- [TikTok Shop Black Friday sales surge](https://36kr.com/newsflashes/4107777903560200) (36kr)
-  TikTok Shop’s Black Friday sales jumped 84% year-on-year in the US and doubled in Europe, reflecting the platform’s expanding e-commerce dominance and the power of short-video-driven shopping.
+- [GPT-6.3 Astra 单日调用突破百亿](https://www.v2ex.com/t/1264250) (V2EX)
+  GPT-6.3 Astra单日调用突破百亿级别，但低调的调用倍率0.013x显示压力可控，彰显了大模型算力使用效率的新基准。
+- [2026年前十个月微短剧产量激增17倍](https://www.v2ex.com/t/1264244) (V2EX)
+  2026年前十个月微短剧产量激增17倍，AI生成占比超94%，标志着内容产业AI化加速与版权监管的新挑战。
+- [海辰储能发布∞Power 10MWh/10MW方案](https://36kr.com/newsflashes/4110517103085318?f=rss) (36kr)
+  海辰储能发布∞Power 10MWh/10MW方案，聚焦安全、成本、AI融合，推动GWh级长时储能场站落地，助力可再生能源平稳接入。
+- [复旦团队成立的长缨超存获近亿元天使轮](https://36kr.com/p/4107161380701699?f=rss) (36kr)
+  复旦团队成立的长缨超存获近亿元天使轮，聚焦二维半导体材料新型存储芯片，旨在突破传统存储速度瓶颈。
+- [Arklet 0.5.0新增Apple照片冷备、压缩限速、快照对比功能](https://www.v2ex.com/t/1264242) (V2EX)
+  Arklet 0.5.0新增Apple照片冷备、压缩限速、快照对比功能，并送出Pro买断码，提升本地加密备份安全性与效率。
 
 ## 2. 趋势与解读
-- [Feifei Li joins AMD as VP](https://36kr.com/p/4107078437308163) (36kr)
-  Feifei Li’s appointment as AMD deputy chief signals intensified competition in the AI chip market, as traditional giants race to secure top talent against surging startup challenges.
-- [Large model firms offer high pay to retain talent](https://36kr.com/p/4107566854227463) (36kr)
-  AI unicorns and big-model companies are offering top-tier salaries not just to attract but to reduce long-term costs through efficiency, reflecting a shift in how AI expertise is valued and compensated.
-- [OpenFace: permanent open-source AI model archive](https://openface.co/) (Hacker News)
-  OpenFace launches as a curated, permanent repository for open-source AI models, aiming to preserve versions, provenance, and ensure long-term research reproducibility amid rapid model turnover.
-- [Whoops we relied on Microsoft again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) (Hacker News)
-  A tech journalist recounts real-world disruptions from over-reliance on Microsoft ecosystems, serving as a cautionary tale about vendor lock-in risks in an increasingly cloud-dependent world.
-- [Digital nomad 2.0: AI agents form companies](https://36kr.com/p/4107441482991362) (36kr)
-  The rise of digital nomad 2.0, where individuals leverage AI agents for design, coding, and customer service, redefines company structure and blurs the line between solo entrepreneurs and micro-enterprises.
+- [Astra 6.3前端审美大幅提升](https://www.v2ex.com/t/1264259) (V2EX)
+  Astra 6.3前端审美大幅提升，布局合理化、加入动画，基本可替代Claude，显示大模型产品化竞争向UI/UX与交互体验延伸。
+- [中印尼AI应用合作中心启动](https://36kr.com/newsflashes/4110168638293761?f=rss) (36kr)
+  中印尼AI应用合作中心启动，聚焦项目合作、产品展示、人才培养，推动中国AI技术与印尼本地场景深度结合，彰显全球南方AI合作新趋势。
+- [石墨烯基超导晶体管 pilot-line 产能达99.86%](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) (Hacker News)
+  石墨烯基超导晶体管 pilot-line 产能达99.86%，突显材料制程与器件可控性的重大突破，预示着下一代高算力芯片的量产可能。
+- [编译时内存安全检查工具覆盖C/C++](https://safe-c-project.github.io/) (Hacker News)
+  编译时内存安全检查工具覆盖C/C++，通过静态分析消除缓冲区溢出等漏洞，为系统级安全提供底层根基，符合行业对内存安全的强监管趋势。
+- [混合精度训练中NaN梯度传播机制深度剖析](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans) (Hacker News)
+  混合精度训练中NaN梯度传播机制深度剖析，揭示了梯度过滤如何导致权重NaN，对大模型训练稳定性的警示意义重大。
 
 ## 3. 工具与深读
-- [Cove: lightweight native AI coding agent app](https://www.v2ex.com/t/1263766) (V2EX)
-  Developer releases Cove, a native alternative to Orca built without Electron, supporting iOS and Android natively to manage multiple AI coding agents while conserving memory and battery.
-- [Things cross-ecosystem workaround](https://sspai.com/post/84834) (sspai)
-  A user shares a Matrix-based workflow to sync Things tasks across Windows, macOS, and mobile, solving the official Windows client gap through creative cross-platform integration.
-- [Use ESP8266 for NAS remote startup](https://sspai.com/post/117393) (sspai)
-  Tutorial shows how to use an ESP8266 as a remote trigger and Cloudflare Worker as the button to implement Wake-on-LAN, enabling NAS power-on over the internet without extra hardware.
-- [How to make AI pixel art games](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai) (Hacker News)
-  A practical guide on using AI tools to generate authentic pixel-art games, covering model selection, asset creation, and workflow tips for indie developers and hobbyists.
-- [Apple at Work: enterprise Mac usage insights](https://sspai.com/post/120244) (sspai)
-  Insights from Apple events on how large companies are rethinking Mac deployment, management, and customization at scale, featuring real-world use cases in brand and creative workflows。
+- [RScode用Rust重写VSCode核心](https://github.com/rokartur/rscode) (Hacker News)
+  RScode用Rust重写VSCode核心，提供轻量化、高度可定制的编辑器体验，展示了Rust在系统级工具中的成熟应用可能。
+- [Edge浏览器简化PWA安装流程](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) (Hacker News)
+  Edge浏览器简化PWA安装流程，用户无需额外步骤即可安装网页应用，降低了跨平台网页应用部署的门槛。
+- [利用电磁故障注入提取智能家居设备固件](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) (Hacker News)
+  利用电磁故障注入提取智能家居设备固件，揭示了物理层面的固件提取与安全审计新方法，对IoT安全研究具有指导意义。
+- [通过Matrix和云中转，实现Things笔记跨平台同步](https://sspai.com/post/84834) (SSPAI)
+  通过Matrix和云中转，实现Things笔记在Windows、Android、iOS间的无缝同步，提供了跨生态笔记互操作的实用方案。
+- [使用Cloudflare Worker实现NAS远程唤醒](https://sspai.com/post/117393) (SSPAI)
+  使用Cloudflare Worker作为外网按钮，ESP8266作为信使实现Wake-on-LAN，让局域网NAS实现远程安全唤醒，无需公网端口暴露。
