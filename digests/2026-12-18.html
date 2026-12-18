@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tech News | 2026-12-18</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-primary: #f3f4f6;
+            --bg-secondary: #ffffff;
+            --bg-tertiary: #f9fafb;
+            --border: #e5e7eb;
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --accent: #f97316;
+            --accent-hover: #ea580c;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .back-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        .header-date {
+            font-size: 14px;
+            color: var(--text-secondary);
+            font-family: monospace;
+        }
+
+        /* Main */
+        main {
+            flex: 1;
+            padding: 40px 0;
+        }
+
+        .digest-item {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .digest-content {
+            padding: 32px;
+        }
+
+        /* Content Styles */
+        .digest-content h1 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        .digest-content h2 {
+            font-size: 18px;
+            margin: 32px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-primary);
+        }
+
+        .digest-content p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        .digest-content ul {
+            padding-left: 20px;
+            margin-bottom: 24px;
+        }
+
+        .digest-content li {
+            margin-bottom: 12px;
+            color: var(--text-secondary);
+        }
+
+        .digest-content a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .digest-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            padding: 32px 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+            background: var(--bg-secondary);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-inner">
+                <a href="../index.html" class="back-link">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Daily Tech News
+                </a>
+                <span class="header-date">2026-12-18</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <article class="digest-item">
+                <div class="digest-content">
+                    <h1>Daily Tech News | 2026-12-18</h1>
+<p>2026-12-18 科技界今日焦点：AI 模型竞争加速、身份安全漏洞曝光、消费电子新品发布等重磅新闻接连登场。本简报精选了跨 AI、安全、硬件及平台创新的 15 条关键资讯，带您快速捕捉行业脉搏。</p>
+<h2>1. 今日必读</h2>
+<ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a> (Hacker News)
+  Mistral AI 发布 Nano 和 Flash 两款轻量化大模型，在性能与成本间取得平衡，推动端侧 AI 商业化，或将对闭源模型构成新竞争。</li>
+<li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227/">Keycloak authentication bypass/account takeover vulnerability</a> (Hacker News)
+  NIST 官方记录 CVE-2026-127227，Keycloak 存在严重认证绕过漏洞，可能导致账户被劫持，广泛使用的身份管理系统需紧急打补丁。</li>
+<li><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html/">Google Search now forcing login after 30 results</a> (Hacker News)
+  Google 搜索在超过 30 条结果后强制登录，显著改变搜索可及性与 SEO 策略，用户需登录才能查看更多信息。</li>
+<li><a href="https://36kr.com/newsflashes/4117190506547204">OnePlus Turbo 7 series released, starting at 2649 yuan</a> (36kr)
+  一加发布 Turbo 7 系列两款机型，Pro 首发 3699 元，标准版 2649 元，搭载第五代骁龙 8 并创新风神战甲散热，主打高帧游戏与大电池，中高端手机市场竞争加剧。</li>
+<li><a href="https://36kr.com/newsflashes/4117133358680067">B站 2026 annual report first recommends Toy interactive play, experience exceeds 2 billion</a> (36kr)
+  哔哩哔哩 2026 年报首次引入 Toy 互动玩法，用户体验突破 2 亿次，较 7 月增长超 22 倍，UP 主可通过 AI Agent 一键将网页转为站内可玩互动内容，标志新媒体形式创新。</li>
+</ul>
+<h2>2. 趋势与解读</h2>
+<ul>
+<li><a href="https://www.v2ex.com/t/1265454">Full AI era, why fewer layoffs at big tech?</a> (V2EX)
+  网友热议为何今年大厂裁员减少，认为 AI 并未大规模替代人类，反而通过提效降低对人力的依赖，且经济与政策因素共同抑制大规模裁员浪潮。</li>
+<li><a href="https://36kr.com/p/4116017991517697">ByteDance Tencent Alibaba AI war in 2026: can't win, can't stop</a> (36kr)
+  36氪深度访谈三家巨头 AI 战略，揭示在模型竞争、生态整合与企业落地间的博弈，行业正向 AGI 与产业化并行的双轨路径发展。</li>
+<li><a href="https://36kr.com/newsflashes/4117153101760516">Horizon launches Jingzhou 7P autonomous driving platform, market 2027</a> (36kr)
+  地平线发布征程 7P 芯片，原生 BPU 与 CV ISP 支持 500/600B 参数端侧模型，2027 年量产，是 L4 自动驾驶基础设施的关键一步，或重塑 robotaxi 与智能出行格局。</li>
+<li><a href="https://36kr.com/newsflashes/4117135125497863">Report: Minors' gaming time/consumption both under 20%</a> (36kr)
+  中国音协游戏委 2026 年报显示，未成年人网络娱乐中游戏占比降至 17.6%，消费占 18.8%，监管日益严格与内容多元化共同影响青少年数字消费习惯。</li>
+<li><a href="https://www.huxiu.com/article/4914536.html">AI will be 10x faster in 2027, 99% unaware</a> (Huxiu)
+  知名天使投资人 埃拉德·吉尔 预测 AI 能力将在 2027 年提升 10 倍，但 99% 的人未意识到，提醒社会需尽早做好数字素养与政策准备。</li>
+</ul>
+<h2>3. 工具与深读</h2>
+<ul>
+<li><a href="https://www.v2ex.com/t/1265458">Developed a Bilibili desktop client with Rust and GPUI</a> (V2EX)
+  使用 Rust 和 GPUI 开发的开源哔哩哔哩桌面客户端 GiliGili，支持视频、番剧、直播、弹幕、画中画，并提供多账号管理与自定义体验，跨平台兼容 macOS/Windows/Linux。</li>
+<li><a href="https://dazui.welllived.cn/">"Big Mouth" app eats unnecessary computer files</a> (V2EX)
+  免费工具“大嘴”专注于清理电脑无用文件，自动扫描并删除占空间垃圾，帮助用户快速回收存储空间，无需复杂操作。</li>
+<li><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native desktop and web on Rune</a> (Hacker News)
+  Opencode v2.6.0 引入 Rune 框架，让开发者无需 Electron 即可构建原生桌面/网页应用，性能更流畅，体积更小，并获得系统原生集成与更好的安全性。</li>
+<li><a href="https://sspai.com/post/99910">iPhone privacy protection tips you should know</a> (SSPAI)
+  少数派整理的 iPhone 隐私保护技巧合集，涵盖应用权限、追踪限制、设置步骤等，帮助用户最大程度锁定个人数据与防止外泄。</li>
+<li><a href="https://sspai.com/post/118379">How to use AI well: first understand data security before prompt tweaking</a> (SSPAI)
+  在使用任何 AI 工具前，先明确数据来源与流向比精通提示词更有价值，文章提供数据安全核查要点，促进负责任的 AI 交互习惯。</li>
+</ul>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Daily Tech News · 由 GLM-5.1 自动生成
+        </div>
+    </footer>
+</body>
+</html>
