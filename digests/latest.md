@@ -1,42 +1,39 @@
-# Daily Tech News | 2026-12-18
+# Daily Tech News | 2026-12-19
 
-2026-12-18 科技界今日焦点：AI 模型竞争加速、身份安全漏洞曝光、消费电子新品发布等重磅新闻接连登场。本简报精选了跨 AI、安全、硬件及平台创新的 15 条关键资讯，带您快速捕捉行业脉搏。
+随着2026年末的脚步临近，科技行业呈现出AI安全升级、硬件算力突破与产业生态重塑的三大趋势。本期简报精选了五条今日最具影响力的科技新闻，涵盖从芯片供应链到生成式AI应用的全方位动态，希望能为您带来清晰的行业洞察。
 
 ## 1. 今日必读
-
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) (Hacker News)
-  Mistral AI 发布 Nano 和 Flash 两款轻量化大模型，在性能与成本间取得平衡，推动端侧 AI 商业化，或将对闭源模型构成新竞争。
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227/) (Hacker News)
-  NIST 官方记录 CVE-2026-127227，Keycloak 存在严重认证绕过漏洞，可能导致账户被劫持，广泛使用的身份管理系统需紧急打补丁。
-- [Google Search now forcing login after 30 results](https://www.seroundtable.com/google-search-login-30-results-42783.html/) (Hacker News)
-  Google 搜索在超过 30 条结果后强制登录，显著改变搜索可及性与 SEO 策略，用户需登录才能查看更多信息。
-- [OnePlus Turbo 7 series released, starting at 2649 yuan](https://36kr.com/newsflashes/4117190506547204) (36kr)
-  一加发布 Turbo 7 系列两款机型，Pro 首发 3699 元，标准版 2649 元，搭载第五代骁龙 8 并创新风神战甲散热，主打高帧游戏与大电池，中高端手机市场竞争加剧。
-- [B站 2026 annual report first recommends Toy interactive play, experience exceeds 2 billion](https://36kr.com/newsflashes/4117133358680067) (36kr)
-  哔哩哔哩 2026 年报首次引入 Toy 互动玩法，用户体验突破 2 亿次，较 7 月增长超 22 倍，UP 主可通过 AI Agent 一键将网页转为站内可玩互动内容，标志新媒体形式创新。
+- [Microsoft moves post-quantum crypto defense target forward to 2027](https://36kr.com/newsflashes/4118556223868933?f=rss) (36kr)
+  微软提前将后量子加密防御目标至2027年底，较原定2029年提前两年。背景是NSA警告及AI模型对互联网安全的威胁，标志着产业加速向抗量子能力升级。
+- [Anthropic expands Claude safety, restricts next-gen Opus from LLM pretraining](https://36kr.com/newsflashes/4118531321155588?f=rss) (36kr)
+  Anthropic扩大Claude安全防护，从下一代Opus模型开始限制其参与大模型预训练研究。旨在放缓模型能力提升速度，体现AI公司在安全合规上的主动布局。
+- [TCL deploys 10,000+ AI agents, targets 2026 token consumption >14 quadrillion](https://36kr.com/newsflashes/4118491405848834?f=rss) (36kr)
+  TCL已上线超1万个AI Agent，实现全流程AI渗透率超30%，预计2026年Token消耗量将超过14万亿。这展示了企业级AI应用的规模化进程与人才培养成效。
+- [Waymo lobbies to restart robotaxi in NYC](https://36kr.com/newsflashes/4118487579594755?f=rss) (36kr)
+  Waymo持续游说纽约州重启自动驾驶出租车计划，已在15城运营并迫切希望引入纽约。这标志着Robotaxi业务从西海岸向东部关键市场的扩张关键节点。
+- [OpenAI launches marketing-specific ChatGPT](https://36kr.com/newsflashes/4118507542040834?f=rss) (36kr)
+  OpenAI推出面向营销领域的ChatGPT，聚焦广告文案生成、客户互动等场景。这标志着生成式AI向行业专属方向的深入延伸，或将重塑营销创作生态。
 
 ## 2. 趋势与解读
-
-- [Full AI era, why fewer layoffs at big tech?](https://www.v2ex.com/t/1265454) (V2EX)
-  网友热议为何今年大厂裁员减少，认为 AI 并未大规模替代人类，反而通过提效降低对人力的依赖，且经济与政策因素共同抑制大规模裁员浪潮。
-- [ByteDance Tencent Alibaba AI war in 2026: can't win, can't stop](https://36kr.com/p/4116017991517697) (36kr)
-  36氪深度访谈三家巨头 AI 战略，揭示在模型竞争、生态整合与企业落地间的博弈，行业正向 AGI 与产业化并行的双轨路径发展。
-- [Horizon launches Jingzhou 7P autonomous driving platform, market 2027](https://36kr.com/newsflashes/4117153101760516) (36kr)
-  地平线发布征程 7P 芯片，原生 BPU 与 CV ISP 支持 500/600B 参数端侧模型，2027 年量产，是 L4 自动驾驶基础设施的关键一步，或重塑 robotaxi 与智能出行格局。
-- [Report: Minors' gaming time/consumption both under 20%](https://36kr.com/newsflashes/4117135125497863) (36kr)
-  中国音协游戏委 2026 年报显示，未成年人网络娱乐中游戏占比降至 17.6%，消费占 18.8%，监管日益严格与内容多元化共同影响青少年数字消费习惯。
-- [AI will be 10x faster in 2027, 99% unaware](https://www.huxiu.com/article/4914536.html) (Huxiu)
-  知名天使投资人 埃拉德·吉尔 预测 AI 能力将在 2027 年提升 10 倍，但 99% 的人未意识到，提醒社会需尽早做好数字素养与政策准备。
+- [TSMC continues advanced process for Chinese car chips & Horizon](https://36kr.com/newsflashes/4118554148491264?f=rss) (36kr)
+  台积电承诺持续为中国车企及地平线等芯片设计伙伴提供车规级先进工艺与产能支持，助力智能驾驶与AI规模化应用。这彰显了芯片供应链在汽车电动化转型中的核心定位。
+- [Google launches Gemini Helium](https://36kr.com/newsflashes/4118488433496071?f=rss) (36kr)
+  谷歌正式推出Gemini Helium，专注端到端代码修复、Bug处理、PR审查及UI迭代。定价每百万token 1.5/7.5美元，支持100万context窗口，提升开发效率与成本可控性。
+- [CockroachDB going closed source](https://www.cockroachlabs.com/blog/source-code-protection/) (Hacker News)
+  CockroachDB宣布新版将闭源，转而提供源代码保护方案。这反映了数据库厂商在商业模式上从开源转向闭源/混合的趋势，影响社区生态与用户自由度。
+- [Redis confirms GitHub breach: hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) (Hacker News)
+  Redis确认GitHub账户被劫持，签名密钥被攻击。这暴露了开源供应链安全风险，提醒企业加强账户凭据管理与签名验证机制，防止恶意代码植入。
+- [AI math breakthrough named #1 by Science](https://36kr.com/p/4118455825174793?f=rss) (36kr)
+  《科学》杂志将AI对数学研究评为年度头号突破。这标志着AI在数学证明、搜索与发现方面的突破性进展，或将重塑数学研究范式与学科协作方式。
 
 ## 3. 工具与深读
-
-- [Developed a Bilibili desktop client with Rust and GPUI](https://www.v2ex.com/t/1265458) (V2EX)
-  使用 Rust 和 GPUI 开发的开源哔哩哔哩桌面客户端 GiliGili，支持视频、番剧、直播、弹幕、画中画，并提供多账号管理与自定义体验，跨平台兼容 macOS/Windows/Linux。
-- ["Big Mouth" app eats unnecessary computer files](https://dazui.welllived.cn/) (V2EX)
-  免费工具“大嘴”专注于清理电脑无用文件，自动扫描并删除占空间垃圾，帮助用户快速回收存储空间，无需复杂操作。
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) (Hacker News)
-  Opencode v2.6.0 引入 Rune 框架，让开发者无需 Electron 即可构建原生桌面/网页应用，性能更流畅，体积更小，并获得系统原生集成与更好的安全性。
-- [iPhone privacy protection tips you should know](https://sspai.com/post/99910) (SSPAI)
-  少数派整理的 iPhone 隐私保护技巧合集，涵盖应用权限、追踪限制、设置步骤等，帮助用户最大程度锁定个人数据与防止外泄。
-- [How to use AI well: first understand data security before prompt tweaking](https://sspai.com/post/118379) (SSPAI)
-  在使用任何 AI 工具前，先明确数据来源与流向比精通提示词更有价值，文章提供数据安全核查要点，促进负责任的 AI 交互习惯。
+- [Muse Glimmer 1.5 open source vision model](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) (Hacker News)
+  Muse Glimmer 1.5开源发布于HuggingFace，30B参数规模。支持多模态任务，在视觉理解与生成方面表现突出，为研究者提供可商用的轻量级模型选择。
+- [Swarmholler: offline search for books and papers](https://github.com/emberian/swarmholler) (Hacker News)
+  Swarmholler是本地书籍与论文搜索引擎，基于Anna's Archive数据构建SQLite索引。离线即可搜索，解决学术资源获取的网络依赖与合规挑战。
+- [GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) (Hacker News)
+  OpenAI发布GPT-Live-1.2，实现全双工视频交互。低延迟实时视频理解与响应展示了语音视频模型的实时化进程，或将改变人机交互形态。
+- [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) (Hacker News)
+  研究展示单核CPU上下一token预测仅需0.76毫秒。这突破了单核推理速度瓶颈，对边缘设备上的大模型部署具有重要意义。
+- [Lokey iOS input method](https://sspai.com/post/119798) (sspai)
+  Lokey是离线中文输入法，兼顾原生手感与隐私保护。支持自定义词库、本地纠错及多种拼音方案，为追求隐私的iOS用户提供替代方案。
